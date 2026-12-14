@@ -1,0 +1,94 @@
+<form action="/my-handling-form-page" method="post">
+    <table border="1">
+        <tr>
+            <td>
+                <table>
+                    <tr>
+                        <th height="50">Sign Up</th>
+                    </tr>
+                <tr>
+                    <td width="260" height="40"><legend>(1) Your Basic Info</legend></td>
+                </tr>
+                <tr>
+                    <td width="260"><label for="name">Name:</label></td>
+                </tr>
+                <tr>
+                    <td width="260" height="40"><input type="text" id="name" name="user_name" /></td>
+                </tr>
+                <tr>
+                    <td width="260"><label for="mail">Email:</label></td>
+                </tr>
+                <tr>
+                    <td width="260" height="40"><input type="email" id="mail" name="user_email" /></td>
+                </tr>
+                <tr>
+                    <td width="260"><label for="pass">Password:</label></td>
+                </tr>
+                <tr>
+                    <td width="260" height="40"><input type="text" id="pass" name="user_password" /></td>
+                </tr>
+                <tr>
+                    <td width="260">Age:</td>
+                </tr>
+                <tr>
+                    <td width="260">
+                        <input type="radio" id="under13" name="age" value="under13" />
+                        <label for="under13">Under 13</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="260">
+                        <input type="radio" id="over13" name="age" value="over13" />
+                        <label for="over13">Over 13</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="260" height="40"><legend>(2) Your Profile</legend></td>
+                </tr>
+                <tr>
+                    <td width="260"><label for="bio">Bio:</label></td>
+                </tr>
+                <tr>
+                    <td width="260" height="40"><textarea id="bio" name="user_bio"></textarea></td>
+                </tr>
+                <tr>
+                    <td width="260"><label for="job">Job Role:</label></td>
+                </tr>
+                <tr>
+                    <td width="260">
+                        <select name="job" id="job">
+                            <option value="frontend">Front-End Developer</option>
+                            <option value="backend">Back-End Developer</option>
+                            <option value="designer">Designer</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="260">Interests:</td>
+                </tr>
+                <tr>
+                    <td width="260">
+                        <input type="checkbox" id="development" name="interest" value="development" />
+                        <label for="development">Development</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="260">
+                        <input type="checkbox" id="design" name="interest" value="design" />
+                        <label for="design">Design</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="260">
+                        <input type="checkbox" id="business" name="interest" value="business" />
+                        <label for="business">Business</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="260"><button type="submit">Sign Up</button></td>
+                </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</form>
